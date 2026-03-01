@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AkeruDev | Portfolio Web Developer</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Blog di AkeruDev, sviluppatore web freelance. Creazione di siti sicuri, moderni e performanti. Dai vita ai tuoi progetti digitali.">
+    <meta name="keywords" content="web developer, blog sviluppatore, sviluppo siti web, web design, AkeruDev">
+    <meta name="author" content="AkeruDev">
+
+    <!-- Security Meta Tags (Deter and Prevent Attacks) -->
+    <!-- CSP: Restricts scripts, styles, and other resources to trusted sources to prevent XSS (Cross Site Scripting) -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests;">
+    <!-- Prevent Clickjacking by disallowing the site to be embedded in iframes on malicious sites -->
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <!-- Prevent MIME-type sniffing (forces browser to respect declared content types) -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="AkeruDev Logo" class="logo-icon-img"> AkeruDev
+            </a>
+            <nav class="nav-links">
+                <ul class="nav-list" role="menubar">
+                    <li role="none"><a href="#hero" class="nav-link" role="menuitem">Home</a></li>
+                    <li role="none"><a href="#blog" class="nav-link" role="menuitem">Blog</a></li>
+                    <li role="none"><a href="#about" class="nav-link" role="menuitem">Chi Sono</a></li>
+                    <li role="none"><a href="#contact" class="nav-link btn-primary-outline"
+                            role="menuitem">Contattami</a></li>
+                    <li class="nav-socials" style="display: flex; gap: 0.5rem; margin-left: 1rem; align-items: center;">
+                        <a href="#" class="social-icon-nav" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-nav" aria-label="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-nav" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section-padding">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <p class="hero-subtitle">Sviluppatore Web & Digital Creator</p>
+                    <h1 class="hero-title">Il Mio <span class="text-gradient">Blog</span> Creativo</h1>
+                    <p class="hero-description">Benvenuti su AkeruDev. Sono uno sviluppatore web specializzato nel
+                        trasformare idee in
+                        esperienze digitali, combinando design e tecnologie moderne con la massima sicurezza.</p>
+                    <div class="hero-actions">
+                        <a href="#blog" class="btn btn-primary">Blog</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-right">
+                    <div class="abstract-shape shape-1"></div>
+                    <div class="abstract-shape shape-2"></div>
+                    <img src="assets/hero_comic_dev.png" alt="Sviluppo Web Developer AkeruDev Comic"
+                        class="hero-img-floating"
+                        style="max-width: 100%; height: auto; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 0 20px rgba(0, 229, 255, 0.2); position: relative; z-index: 2;">
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="blog section-padding">
+            <div class="container">
+                <div class="section-header text-center animate-on-scroll">
+                    <h2 class="section-title">Il Mio <span class="text-gradient">Blog</span></h2>
+                    <p class="section-subtitle">Articoli, tutorial e pensieri sul mondo dello sviluppo web.</p>
+                </div>
+
+                <div class="services-grid" id="blog-container" style="margin-bottom: 3rem;">
+                    <!-- Gli articoli verranno caricati qui dinamicamente tramite JavaScript -->
+                </div>
+
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="blog.html" class="btn btn-primary-outline"
+                        style="padding: 1rem 3rem; font-size: 1.1rem;">Vedi tutti gli articoli</a>
+                </div>
+            </div>
+
+            <!-- Importa i dati del blog -->
+            <script src="js/dati-blog.js"></script>
+            <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                    const container = document.getElementById('blog-container');
+                    let html = '';
+
+                    // Prendiamo i 3 articoli più recenti
+                    let articoliDaMostrare = [];
+                    if (articoliBlog.length >= 3) {
+                        // Ordine visuale: [Secondo più nuovo, Più nuovo (Centro), Terzo più nuovo]
+                        articoliDaMostrare = [articoliBlog[1], articoliBlog[0], articoliBlog[2]];
+                    } else {
+                        articoliDaMostrare = articoliBlog.slice(0, 3);
+                    }
+
+                    articoliDaMostrare.forEach((articolo, index) => {
+                        if (!articolo) return; // safety check
+
+                        // Aggiunge effetti speciali al secondo articolo centrale (index === 1)
+                        const isCenter = index === 1;
+                        const extraStyle = isCenter ? 'border-color: var(--accent-primary); transform: scale(1.05); z-index: 10;' : '';
+
+                        // Assicuriamoci che il bottone centrale sia pieno (primary) e gli altri outline
+                        const buttonStyle = isCenter ? 'btn-primary' : 'btn-primary-outline';
+
+                        html += `
+                            <div class="service-card glass-panel animate-on-scroll is-visible"
+                                style="--delay: ${index + 1}; display: flex; flex-direction: column; justify-content: space-between; padding: 2.5rem; ${extraStyle}">
+                                <div>
+                                    <h3 style="color: var(--accent-primary); font-size: 1.5rem; margin-bottom: 0.5rem;">
+                                        ${articolo.titolo}</h3>
+                                    <div style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                                        ${articolo.data}</div>
+                                    <p style="color: var(--text-secondary); margin-bottom: 2rem;">
+                                        ${articolo.riassunto}
+                                    </p>
+                                </div>
+                                <a href="${articolo.link}" class="btn ${buttonStyle} w-100"
+                                    style="text-align: center;">Leggi Articolo</a>
+                                </div>
+                            `;
+                    });
+
+                    container.innerHTML = html;
+                });
+            </script>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding relative">
+            <div class="container about-container">
+                <div class="about-content animate-on-scroll">
+                    <h2 class="section-title">Chi <span class="text-gradient">Sono</span></h2>
+                    <p>Trasformare fogli bianchi in interfacce digitali complesse è la mia più grande passione. In
+                        questo spazio unisco la mia passione di sviluppatore al desiderio di condividere con la
+                        community
+                        tutto ciò che imparo ogni giorno.</p>
+                    <p>Credo che il web sia il posto migliore per sperimentare e crescere:
+                        in questo blog troverai guide pratiche,
+                        consigli sull'architettura del codice e riflessioni per costruire il web del domani insieme.
+                    </p>
+                    <ul class="about-highlights">
+                        <li><span>✔</span> Tutorial e Guide Pratiche</li>
+                        <li><span>✔</span> Analisi di Nuovi Framework</li>
+                        <li><span>✔</span> Riflessioni per Sviluppatori</li>
+                    </ul>
+                </div>
+                <div class="about-visual animate-on-scroll glass-panel">
+                    <div class="stat-box">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Dedizione al Codice</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding bg-surface">
+            <div class="container contact-container">
+                <div class="section-header text-center animate-on-scroll">
+                    <h2 class="section-title"><span class="text-gradient">CONTATTAMI</span></h2>
+                    <p class="section-subtitle">Sono pronto ad ascoltarti
+                    </p>
+                </div>
+
+                <div class="animate-on-scroll" style="max-width: 600px; margin: 0 auto;">
+                    <div class="glass-panel"
+                        style="display: flex; flex-direction: column; justify-content: center; text-align: center; padding: 3rem 2rem;">
+                        <div
+                            style="width: 64px; height: 64px; background: rgba(0, 229, 255, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto; color: var(--accent-primary);">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <h3 style="color: var(--text-primary); font-size: 1.5rem; margin-bottom: 1rem;">Scrivimi</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 2rem;">Per info o saluti</p>
+
+                        <div style="margin-bottom: 2rem;">
+                            <span id="contactEmailText" class="text-gradient"
+                                style="font-size: 1.25rem; font-weight: 700;">mail@akerudev.it</span>
+                        </div>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links"
+                style="margin-bottom: 1rem; display: flex; justify-content: center; gap: 1.5rem; font-size: 0.9rem;">
+                <a href="privacy-policy.html" class="nav-link">Privacy Policy</a>
+                <a href="cookie-policy.html" class="nav-link">Cookie Policy</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" class="social-icon" aria-label="Facebook">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" aria-label="LinkedIn">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" aria-label="Instagram">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+            </div>
+            <p>&copy; 2026 AkeruDev. Tutti i diritti riservati. <br><small>Sito sicuro e ottimizzato.</small></p>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookieConsentBanner" class="cookie-banner hidden">
+        <div class="cookie-content">
+            <h4>Impostazioni Cookie 🍪</h4>
+            <p>Utilizziamo i cookie per offrirti l'esperienza migliore, personalizzare i contenuti e analizzare il
+                nostro traffico. Leggi la nostra <a href="cookie-policy.html"
+                    style="text-decoration: underline; color: var(--accent-primary);">Cookie Policy</a> per saperne di
+                più.</p>
+        </div>
+        <div class="cookie-actions">
+            <button id="btnAcceptCookies" class="btn btn-primary btn-sm">Accetta Tutti</button>
+            <button id="btnDenyCookies" class="btn btn-primary-outline btn-sm">Rifiuta</button>
+            <button id="btnPrefCookies" class="btn btn-secondary btn-sm"
+                style="font-size: 0.85rem; padding: 0.5rem 1rem;">Preferenze</button>
+        </div>
+    </div>
+
+    <!-- Cookie Preferences Modal -->
+    <div id="cookiePrefModal" class="cookie-modal">
+        <div class="cookie-modal-content glass-panel">
+            <div class="cookie-modal-header">
+                <h3>Preferenze Cookie</h3>
+                <button id="closeCookiePref" class="close-modal" aria-label="Chiudi">&times;</button>
+            </div>
+            <div class="cookie-modal-body">
+                <p>Gestisci le tue preferenze sui cookie. I cookie strettamente necessari sono sempre attivi per il
+                    corretto funzionamento del sito.</p>
+
+                <div class="cookie-option">
+                    <div class="cookie-option-info">
+                        <strong>Strettamente Necessari</strong>
+                        <span>Essenziali per il funzionamento del sito.</span>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked disabled>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="cookie-option">
+                    <div class="cookie-option-info">
+                        <strong>Analitici</strong>
+                        <span>Ci aiutano a capire come i visitatori interagiscono col sito.</span>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="cookieAnalytics">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="cookie-option">
+                    <div class="cookie-option-info">
+                        <strong>Marketing</strong>
+                        <span>Usati per annunci pertinenti.</span>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="cookieMarketing">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+            <div class="cookie-modal-footer">
+                <button id="btnSaveCookiePref" class="btn btn-primary w-100">Salva Preferenze</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Torna in cima">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
