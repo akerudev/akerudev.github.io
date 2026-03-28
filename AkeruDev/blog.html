@@ -92,6 +92,13 @@
                     const container = document.getElementById('all-blog-container');
                     let html = '';
 
+                    // Aggiungi la funzione di escape
+const escapeHTML = (str) => {
+    const p = document.createElement('p');
+    p.textContent = str;
+    return p.innerHTML;
+};
+
                     articoliBlog.forEach((articolo, index) => {
                         html += `
                             <div class="service-card glass-panel animate-on-scroll is-visible"
