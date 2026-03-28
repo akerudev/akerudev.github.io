@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     </p>
                 </div>
                 <a href="${encodeURI(articolo.link)}" 
-                   target="_blank" 
+                   
                    rel="noopener noreferrer" 
                    class="btn ${buttonStyle} w-100" 
                    style="text-align: center;">
