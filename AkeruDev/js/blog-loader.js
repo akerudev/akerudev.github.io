@@ -1,3 +1,10 @@
+// Funzione di encoding/escape
+const escapeHTML = (str) => {
+    if (!str) return "";
+    const p = document.createElement('p');
+    p.textContent = str; // textContent esegue l'encoding automatico
+    return p.innerHTML;
+};
 document.addEventListener('DOMContentLoaded', function () {
     const container = document.getElementById('blog-container');
     if (!container) return; // Evita errori se la sezione blog non esiste nella pagina
