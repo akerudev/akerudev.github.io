@@ -7,7 +7,7 @@ const articoliBlog = [
         "stileBottone": "btn-primary"
     },
     {
-        "titolo": "Accessibilità Web (A11y)",
+        "titolo": "Accessibilità Web",
         "data": "27 Febbraio 2026",
         "riassunto": "Scopri l'importanza dell'accessibilità web e come sviluppare siti inclusivi e accessibili per tutti gli utenti.",
         "link": "blog-accessibilita-web.html",
