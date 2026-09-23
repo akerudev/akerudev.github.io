@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Come si scrive un articolo"
-description: "Articolo di esempio: mostra titoli, elenchi, codice e citazioni con lo stile del sito. Cancellalo quando pubblichi il primo vero."
-tags: [guida]
+title: "laboratorio cybersecurity"
+description: "Come Costruire un Laboratorio di Cybersecurity Domestico"
+tags: [laboratorio cybersecurity]
 ---
 
 # Come Costruire un Laboratorio di Cybersecurity Domestico
