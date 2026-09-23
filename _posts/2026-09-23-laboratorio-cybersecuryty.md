@@ -47,8 +47,4 @@ In un ambiente tecnico denso, la documentazione è importante quanto il codice. 
 
 Organizzare gli appunti e gli snippet in un vault locale basato su Markdown, come **Obsidian** o **Joplin**, permette di catalogare le procedure di penetrazione in cartelle ordinate, creando una base di conoscenza personale che cresce parallelamente alle proprie competenze.
 
-## Immagini
-
-Metti le immagini in `assets/img/` e richiamale così:
-
 ![Logo AkeruDev]({{ '/assets/img/logo.png' | relative_url }})
