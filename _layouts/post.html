@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="article">
+  <header>
+    <p class="meta">LOAD "{{ page.title | upcase | escape }}",8,1<br>READY.</p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d.%m.%Y' }}</time>
+      {%- if page.tags.size > 0 %} / {{ page.tags | join: ' / ' | upcase }}{% endif %}
+    </p>
+  </header>
+  <div class="post-body">
+    {{ content }}
+  </div>
+  <p><a class="back" href="{{ '/articoli/' | relative_url }}">&lt; LIST ARTICOLI</a></p>
+</article>
