@@ -58,13 +58,21 @@ layout: default
     <p>Tutto quello che mostro lo provo prima su un lab casalingo: container Docker per il pentesting, un dominio Active Directory vulnerabile da attaccare, CTF risolte e raccontate passo per passo.</p>
    
   </div>
-  <ul class="dir" aria-label="Contenuti del laboratorio">
+    <ul class="dir" aria-label="Esperimenti del laboratorio">
     <li class="row" aria-hidden="true"><span>0</span><span class="head">"AKERUDEV LAB    " AK 2A</span></li>
-    <li class="row"><span class="blocks">24</span><span class="name">"HOME-LAB DOCKER"</span><span>PRG</span></li>
-    <li class="row"><span class="blocks">31</span><span class="name">"GOAD ACTIVE DIR"</span><span>PRG</span></li>
-    <li class="row"><span class="blocks">17</span><span class="name">"CTF WRITEUP"</span><span>SEQ</span></li>
-    <li class="row"><span class="blocks">9</span><span class="name">"ROADMAP EJPT"</span><span>SEQ</span></li>
-    <li class="row"><span class="blocks">12</span><span class="name">"SLIDE ETHICAL HACKING"</span><span>SEQ</span></li>
+    {% assign lab = site.tags.lab %}
+    {% if lab and lab.size > 0 %}
+      {% for post in lab limit: 8 %}
+      <li><a class="row" href="{{ post.url | relative_url }}">
+        <span class="blocks">{{ post.content | number_of_words | divided_by: 50 | plus: 1 }}</span>
+        <span class="name">"{{ post.title | upcase | truncate: 24, '' | escape }}"</span>
+        <span>PRG</span>
+      </a></li>
+      {% endfor %}
+    {% else %}
+      <li>?FILE NOT FOUND ERROR</li>
+      <li>IL PRIMO ESPERIMENTO ARRIVA PRESTO</li>
+    {% endif %}
     <li aria-hidden="true">571 BLOCKS FREE.</li>
     <li aria-hidden="true">READY.</li>
   </ul>
