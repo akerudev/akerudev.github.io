@@ -1,0 +1,83 @@
+---
+layout: default
+---
+<section class="hero" aria-labelledby="titolo">
+  <div class="hero-text">
+    <div class="boot" aria-hidden="true">
+      <div class="pre">    **** AKERUDEV SECURITY BASIC V2 ****</div>
+      <div class="pre"> 64K RAM SYSTEM  38911 BASIC BYTES FREE</div>
+      <div class="gap">READY.</div>
+      <div>LOAD "AKERUDEV",8,1</div>
+      <div>SEARCHING FOR AKERUDEV</div>
+      <div>LOADING</div>
+      <div>READY.</div>
+      <div>RUN<span class="cursor"></span></div>
+    </div>
+    <h1 id="titolo">Cybersecurity,<br>una riga<br>alla volta.</h1>
+    <p class="lead">Hacking etico, laboratori e normative spiegati senza fumo: contenuti per chi studia sicurezza e per le PMI italiane che vogliono capirla davvero.</p>
+    <div class="actions">
+      <a class="btn" href="{{ site.social.youtube }}" rel="noopener noreferrer">RUN "VIDEO"</a>
+      <a class="btn ghost" href="{{ '/articoli/' | relative_url }}">LIST ARTICOLI</a>
+    </div>
+  </div>
+  <div class="sprite" aria-hidden="true">
+    <div class="sprite-box"><img src="{{ '/assets/img/logo.png' | relative_url }}" alt="" width="184" height="228"></div>
+    <div class="sprite-cap">POKE 53269,1 : REM SPRITE ON</div>
+  </div>
+</section>
+
+<section id="articoli" aria-labelledby="titolo-articoli">
+  <div class="section-head">
+    <div class="cmd" aria-hidden="true">LIST</div>
+    <h2 id="titolo-articoli">ARTICOLI &amp; APPROFONDIMENTI</h2>
+  </div>
+  {% if site.posts.size > 0 %}
+  <ul class="post-list">
+    {% for post in site.posts limit: 4 %}
+    <li>
+      <a class="post-card" href="{{ post.url | relative_url }}">
+        <span class="title">{{ forloop.index | times: 10 }} REM {{ post.title | escape }}</span>
+        <span>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 140 | escape }}</span>
+        <span class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time></span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if site.posts.size > 4 %}
+  <p class="more">50 GOTO <a href="{{ '/articoli/' | relative_url }}">TUTTI GLI ARTICOLI</a></p>
+  {% endif %}
+  {% else %}
+  <p class="empty">?NO ARTICLES ERROR. Il primo articolo arriva presto.</p>
+  {% endif %}
+</section>
+
+<section id="lab" class="lab" aria-labelledby="titolo-lab">
+  <div class="lab-text">
+    <div class="cmd" aria-hidden="true">LOAD "$",8</div>
+    <h2 id="titolo-lab">IL LABORATORIO</h2>
+    <p>Tutto quello che mostro lo provo prima su un lab casalingo: container Docker per il pentesting, un dominio Active Directory vulnerabile da attaccare, CTF risolte e raccontate passo per passo.</p>
+    <p><a class="btn" href="{{ site.social.youtube }}" rel="noopener noreferrer">GUARDA SU YOUTUBE</a></p>
+  </div>
+  <ul class="dir" aria-label="Contenuti del laboratorio">
+    <li class="row" aria-hidden="true"><span>0</span><span class="head">"AKERUDEV LAB    " AK 2A</span></li>
+    <li class="row"><span class="blocks">24</span><span class="name">"HOME-LAB DOCKER"</span><span>PRG</span></li>
+    <li class="row"><span class="blocks">31</span><span class="name">"GOAD ACTIVE DIR"</span><span>PRG</span></li>
+    <li class="row"><span class="blocks">17</span><span class="name">"CTF WRITEUP"</span><span>SEQ</span></li>
+    <li class="row"><span class="blocks">9</span><span class="name">"ROADMAP EJPT"</span><span>SEQ</span></li>
+    <li class="row"><span class="blocks">12</span><span class="name">"SLIDE ETHICAL HACKING"</span><span>SEQ</span></li>
+    <li aria-hidden="true">571 BLOCKS FREE.</li>
+    <li aria-hidden="true">READY.</li>
+  </ul>
+</section>
+
+<section id="contatti" class="contact" aria-labelledby="titolo-contatti">
+  <div class="cmd" aria-hidden="true">10 PRINT "PARLIAMONE"<br>20 GOTO 10</div>
+  <h2 id="titolo-contatti">CONTATTI</h2>
+  <p>Domande su un articolo, idee per un video o la sicurezza della tua azienda: scrivimi dove preferisci.</p>
+  <div class="actions">
+    <a class="btn" href="{{ site.social.linkedin }}" rel="noopener noreferrer">LINKEDIN</a>
+    <a class="btn" href="{{ site.social.youtube }}" rel="noopener noreferrer">YOUTUBE</a>
+    <a class="btn" href="{{ site.social.github }}" rel="noopener noreferrer">GITHUB</a>
+    <a class="btn ghost" href="mailto:{{ site.social.email }}">EMAIL</a>
+  </div>
+</section>
