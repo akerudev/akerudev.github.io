@@ -38,4 +38,4 @@ Un sito statico ha pochissimo da attaccare: non c'è un server mio, né un datab
 
 ## Crediti
 
-Contenuti e codice: AkeruDev.
+Contenuti e codice: AkeruDev (Alessandro Passero)
