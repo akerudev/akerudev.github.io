@@ -8,7 +8,7 @@ description: Informativa sul trattamento dei dati personali del sito AkeruDev.
 
 # Privacy
 
-**Titolare:** AkeruDev
+**Titolare:** AkeruDev (Alessandro Passero)
 
 ## Cookie e tracciamento
 
