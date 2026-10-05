@@ -65,7 +65,7 @@ layout: default
       {% for post in lab limit: 8 %}
       <li><a class="row" href="{{ post.url | relative_url }}">
         <span class="blocks">{{ post.content | number_of_words | divided_by: 50 | plus: 1 }}</span>
-        <span class="name">"{{ post.title | upcase | truncate: 24, '' | escape }}"</span>
+        <span class="name">"{{ post.title | upcase | truncate: 40, '' | escape }}"</span>
         <span>PRG</span>
       </a></li>
       {% endfor %}
