@@ -23,6 +23,6 @@ Il sito non raccoglie dati tramite moduli.
 Il sito è ospitato su GitHub Pages (GitHub, Inc.). Come ogni server web, GitHub può registrare l'indirizzo IP dei visitatori per motivi di sicurezza e funzionamento del servizio. Per i dettagli vedi l'informativa privacy di GitHub.
 
 
-*Ultimo aggiornamento: 23/09/2026*
+*Ultimo aggiornamento: 05/10/2026*
 
 </div>
