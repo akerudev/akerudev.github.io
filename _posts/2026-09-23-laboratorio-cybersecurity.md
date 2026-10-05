@@ -2,7 +2,7 @@
 layout: post
 title: "laboratorio cybersecurity"
 description: "Come Costruire un Laboratorio di Cybersecurity Domestico"
-tags: [lab]
+tags: [lab, post]
 ---
 
 # Come Costruire un Laboratorio di Cybersecurity Domestico
