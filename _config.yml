@@ -35,10 +35,6 @@ kramdown:
 plugins:
   - jekyll-feed
 
-# .well-known è una cartella "nascosta": va inclusa esplicitamente,
-# altrimenti security.txt non viene pubblicato
-include:
-  - .well-known
 
 exclude:
   - LEGGIMI.md
