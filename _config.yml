@@ -15,7 +15,7 @@ timezone: Europe/Rome
 #   sito progetto: url: "https://akerudev.github.io"   baseurl: "/akerudev-site"
 #   dominio tuo:   url: "https://akerudev.it"          baseurl: ""
 url: "https://akerudev.github.io"
-baseurl: "/akerudev"
+baseurl: ""
 
 # I tuoi link: modificali solo qui, il sito li usa ovunque
 social:
