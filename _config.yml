@@ -21,7 +21,7 @@ baseurl: ""
 social:
   linkedin: "https://www.linkedin.com/in/alepassero"
   github: "https://github.com/akerudev"
-  email: "la-tua-email@example.com"
+  
 
 
 # Articoli: ogni file in _posts diventa /articoli/titolo/
