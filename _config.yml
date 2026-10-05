@@ -20,7 +20,6 @@ baseurl: ""
 # I tuoi link: modificali solo qui, il sito li usa ovunque
 social:
   linkedin: "https://www.linkedin.com/in/alepassero"
-  youtube: "https://www.youtube.com/@TUO-CANALE"
   github: "https://github.com/akerudev"
   email: "la-tua-email@example.com"
 
