@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
 </head>
-<body>
+<body{% if page.wide %} class="wide"{% endif %}>
 <a class="skip" href="#contenuto">Vai al contenuto</a>
 {% include header.html %}
 <main id="contenuto" class="wrap">
