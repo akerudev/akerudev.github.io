@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Il diario di bordo di AkeruDev: a 53 anni ho ripreso a studiare informatica e mi sto avvicinando alla cybersecurity, in particolare al SOC.">
+  <title>AkeruDev | Diario di bordo</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --panel: #151b23;
+      --text: #d7dde5;
+      --muted: #8b96a5;
+      --accent: #3fb68b;
+      --line: #263040;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --panel: #ffffff;
+        --text: #1f2933;
+        --muted: #5b6776;
+        --accent: #0f7a5a;
+        --line: #d8dee6;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header { padding: 56px 0 28px; }
+    .handle {
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      color: var(--accent);
+      font-size: 0.95rem;
+      margin: 0 0 12px;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 6vw, 2.6rem);
+      line-height: 1.2;
+      margin: 0 0 14px;
+    }
+    .lead { color: var(--muted); font-size: 1.1rem; margin: 0; }
+    section { padding: 28px 0; border-top: 1px solid var(--line); }
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 14px;
+    }
+    h2::before {
+      content: "> ";
+      color: var(--accent);
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    p { margin: 0 0 16px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .card p:last-child { margin-bottom: 0; }
+    ul.now { list-style: none; padding: 0; margin: 0; }
+    ul.now li {
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--line);
+    }
+    ul.now li:last-child { border-bottom: 0; }
+    ul.now strong { color: var(--accent); font-weight: 600; }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    footer {
+      padding: 28px 0 56px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <p class="handle">AkeruDev@diario:~$</p>
+      <h1>Ho ripreso a studiare a 53 anni.<br>Adesso punto al SOC.</h1>
+      <p class="lead">Questo è il mio diario di bordo: cosa imparo, cosa costruisco e cosa sbaglio lungo la strada.</p>
+    </header>
+
+    <main>
+      <section id="chi-sono">
+        <h2>Chi sono</h2>
+        <p>Mi chiamo Alessandro e online mi trovi come AkeruDev.</p>
+        <p>L'informatica mi ha sempre appassionato, ma da giovane, tra l'adolescenza e i vent'anni, l'ho messa da parte e per tanto tempo non ho più studiato. La vita ha preso un'altra strada: oggi lavoro nel settore ferroviario, un mondo molto lontano dai computer.</p>
+        <p>A 53 anni ho deciso di riprendere in mano quella passione. Mi sono iscritto a Informatica per le Aziende Digitali e adesso sono al terzo anno, con gli ultimi esami e il project work davanti a me.</p>
+      </section>
+
+      <section id="soc">
+        <h2>Perché la cybersecurity, e perché il SOC</h2>
+        <p>Lungo il percorso ho scoperto la cybersecurity, un campo dove c'è davvero bisogno di persone e dove si impara facendo. Quello che mi attira di più è il SOC, il Security Operation Center: osservare, capire cosa succede nei log e riconoscere un attacco mentre accade.</p>
+      </section>
+
+      <section id="difficolta">
+        <h2>Cosa è stato difficile</h2>
+        <p>La parte più dura è stata ricominciare a studiare. Dopo tanti anni lontano dai libri, rimettersi a sedere e imparare di nuovo è stato un po' come rimettersi in forma dopo una lunga pausa: fatica all'inizio, poi l'abitudine.</p>
+        <p>La cybersecurity è un campo enorme, con strumenti nuovi di continuo, e non è ancora semplice starci dietro. Ho dovuto riprendere in mano la programmazione: avevo un'infarinatura di C e ho dovuto imparare Python quasi da capo. Ci sono stati momenti di scoraggiamento, ma ogni errore risolto nel mio laboratorio mi ha insegnato più di una lezione.</p>
+        <div class="card">
+          <p>Di tutto quello che ho fatto finora, la cosa di cui vado più fiero è semplice: a 53 anni mi sono rimesso sui libri e non ho smesso di avere voglia di imparare.</p>
+        </div>
+      </section>
+
+      <section id="adesso">
+        <h2>Cosa sto facendo adesso</h2>
+        <ul class="now">
+          <li><strong>Studio:</strong> ultimi esami all'università e poi il project work.</li>
+          <li><strong>Laboratorio:</strong> un lab fatto in casa con firewall, macchine Windows e Linux e Splunk per guardare i log.</li>
+          <li><strong>Pratica:</strong> sfide su TryHackMe per allenare la mano.</li>
+          <li><strong>Prossimamente qui:</strong> articoli che raccontano i miei esperimenti, uno alla volta.</li>
+        </ul>
+      </section>
+
+      <section id="contatti">
+        <h2>Dove trovarmi</h2>
+        <p>Se hai iniziato tardi anche tu, spero ti sia utile sapere che si può. Se vuoi scambiare due parole, mi trovi su <a href="https://github.com/akerudev" rel="noopener noreferrer">GitHub</a>.</p>
+        <!-- Qui puoi aggiungere il link al tuo profilo LinkedIn:
+             <a href="https://www.linkedin.com/in/IL-TUO-PROFILO" rel="noopener noreferrer">LinkedIn</a> -->
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 AkeruDev. Pagina in costruzione, si aggiorna con me.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
