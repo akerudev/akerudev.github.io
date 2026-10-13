@@ -176,5 +176,5 @@ ul.post-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px
     border-top: 1px solid var(--line);
   }
   .home-grid .col-story section:first-child,
-  .home-grid .col-posts section { border-top: 0; }
+  .home-grid .col-posts section:first-child { border-top: 0; }
 }
