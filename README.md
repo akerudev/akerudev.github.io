@@ -36,13 +36,18 @@ tags: [lab]
 ---
 ```
 
-Poi scrivi il testo sotto, in Markdown. Con il tag `lab` l'articolo compare anche nella sezione del laboratorio.
+Poi scrivi il testo sotto, in Markdown. L'articolo compare da solo nell'elenco della pagina Articoli e tra gli ultimi della home, dal più recente: non serve modificare nessun altro file.
+
+Attenzione: titolo e descrizione vanno sempre tra virgolette, soprattutto se contengono i due punti, altrimenti Jekyll ignora l'intera intestazione e l'articolo esce senza layout.
 
 ## Contatti
 
 - GitHub: [akerudev](https://github.com/akerudev)
 - LinkedIn: [alepassero](https://www.linkedin.com/in/alepassero)
 
+## Licenza
+
+Testi e contenuti: tutti i diritti riservati, salvo diversa indicazione. Se vuoi citare o riusare qualcosa, scrivimi.
 ## Licenza
 
 Testi e contenuti: tutti i diritti riservati, salvo diversa indicazione. Se vuoi citare o riusare qualcosa, scrivimi.
