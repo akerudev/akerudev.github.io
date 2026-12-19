@@ -16,7 +16,7 @@
 }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); scroll-behavior: smooth; }
 body {
   margin: 0;
   color: var(--text);
@@ -49,6 +49,7 @@ body::after {
     repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0) 0 2px, rgba(0, 0, 0, 0.18) 2px 3px);
 }
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   body::before { background-image: url("../img/rain-static.svg"); }
   .hero h1, .handle::after { animation: none !important; }
   .hero h1 { width: auto; border-right: 0; }
@@ -258,4 +259,37 @@ ul.post-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px
   }
   .home-grid .col-story section:first-child,
   .home-grid .col-posts section:first-child { border-top: 0; }
+}
+
+/* Pulsante "torna su": un semplice link, nessuno script */
+.to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  font-family: var(--mono);
+  font-size: 1.2rem;
+  color: var(--accent);
+  text-decoration: none;
+  background: rgba(2, 8, 4, 0.9);
+  border: 1px solid var(--accent-soft);
+  border-radius: 6px;
+  box-shadow: 0 0 12px rgba(57, 255, 122, 0.15);
+  z-index: 5;
+}
+.to-top:hover { border-color: var(--accent); box-shadow: var(--glow); }
+/* Dove il browser lo permette, compare solo dopo aver iniziato a scorrere */
+@supports (animation-timeline: scroll()) {
+  .to-top {
+    animation: to-top-show linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 300px;
+  }
+  @keyframes to-top-show {
+    from { opacity: 0; visibility: hidden; transform: translateY(10px); }
+    to { opacity: 1; visibility: visible; transform: none; }
+  }
 }
