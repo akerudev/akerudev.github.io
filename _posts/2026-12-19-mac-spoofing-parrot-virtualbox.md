@@ -5,7 +5,6 @@ description: "Guida pratica al MAC spoofing su Parrot OS in VirtualBox, differen
 tags: ["cybersecurity", "parrot-os", "virtualbox", "vpn", "privacy", "networking"]
 ---
 
-# Oltre il MAC Address: Anonimato su Parrot OS in VirtualBox con VPN
 
 Quando si muovono i primi passi nella cybersecurity o nella tutela della privacy, una delle prime operazioni che si imparano è il **MAC spoofing**. Su un ambiente come **Windows 11 + VPN + VirtualBox con Parrot OS**, però, modificare l'indirizzo MAC della macchina virtuale è utile per test di rete e igiene locale, ma **da solo non rende anonimi su Internet**.
 
