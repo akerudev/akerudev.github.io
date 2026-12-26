@@ -7,7 +7,8 @@ permalink: /privacy/
 
 # Privacy e cookie
 
-**Titolare:** Alessandro Passero
+**Titolare:** Alessandro Passero, contattabile su
+[LinkedIn](https://www.linkedin.com/in/alepassero/).
 
 **Dati trattati.** Questo sito è un diario personale. Non ha
 moduli, registrazione, pubblicità o strumenti di statistica.
@@ -20,5 +21,14 @@ ho accesso a questi log. Dettagli e tempi di conservazione:
 
 **Cookie.** Il sito non usa cookie né altri strumenti di
 tracciamento.
+
+**Contatti.** Se mi scrivi su LinkedIn, uso i tuoi dati solo per
+risponderti e li conservo per il tempo necessario a farlo. Per la
+piattaforma vale l'informativa privacy di LinkedIn.
+
+**I tuoi diritti.** Puoi chiedermi di accedere ai tuoi dati,
+correggerli, cancellarli o limitarne l'uso, e opporti al
+trattamento. Puoi anche rivolgerti al
+[Garante privacy](https://www.garanteprivacy.it) con un reclamo.
 
 Ultimo aggiornamento: 26 dicembre 2026
