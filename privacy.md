@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Privacy e cookie
+description: Informativa privacy e cookie del diario di bordo di Alessandro Passero.
 permalink: /privacy/
 ---
 
