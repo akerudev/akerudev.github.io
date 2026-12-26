@@ -7,8 +7,8 @@ permalink: /privacy/
 
 # Privacy e cookie
 
-**Titolare:** Alessandro Passero, contattabile su
-[LinkedIn](https://www.linkedin.com/in/alepassero/).
+**Titolare:** Alessandro Passero, contattabile tramite i recapiti
+nella sezione [Contatti]({{ '/#contatti' | relative_url }}).
 
 **Dati trattati.** Questo sito è un diario personale. Non ha
 moduli, registrazione, pubblicità o strumenti di statistica.
