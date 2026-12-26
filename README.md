@@ -47,7 +47,7 @@ Attenzione: titolo e descrizione vanno sempre tra virgolette, soprattutto se con
 
 ## Licenza
 
-Testi e contenuti: tutti i diritti riservati, salvo diversa indicazione. Se vuoi citare o riusare qualcosa, scrivimi.
+Testi e contenuti: tutti i diritti riservati, salvo diversa indicazione. 
 ## Licenza
 
-Testi e contenuti: tutti i diritti riservati, salvo diversa indicazione. Se vuoi citare o riusare qualcosa, scrivimi.
+Testi e contenuti: tutti i diritti riservati, salvo diversa indicazione. 
